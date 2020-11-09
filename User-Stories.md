@@ -1,4 +1,4 @@
-**•Section 1:**##  User Story 1
+**•Section 1:** ##  User Story 1
 As a user, I want select the language when I play the game.
 Acceptance Criteria: Displaying various languages availability from Database whenever user clicks the language option  
 Description: At first on the menu page there will be an option Language to select which includes various languages. Providing this option will help the user to understand the game much easy with the language he knows.
