@@ -1,1 +1,3 @@
 Pac-Man is a maze-chase video game. The objective of the game is to eat all of the dots placed in the maze while avoiding four colored ghosts – red, pink, orange, and cyan. When all of the dots are eaten, the player advances to the next level. If Pac-Man makes contact with a ghost, he will lose a life, the game ends when all lives are lost.
+
+In the game, Pac-man will have a bonus point, if it consumes it then it will have a special ability to consume the ghost to save itself.
